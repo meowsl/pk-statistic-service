@@ -1,0 +1,29 @@
+[project]
+name = "statistic"
+version = "0.1.0"
+description = "A service for isolating the logic of calculating statistics"
+readme = "README.md"
+authors = [
+    { name = "rsue-digital", email = "webadmin@rsue.ru" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "asgiref>=3.11.1",
+    "asyncio>=4.0.0",
+    "asyncpg>=0.31.0",
+    "fastapi>=0.135.2",
+    "fastapi-camelcase>=2.0.0",
+    "prometheus-fastapi-instrumentator>=7.1.0",
+    "psycopg2-binary>=2.9.11",
+    "pydantic-settings>=2.13.1",
+    "python-dotenv>=1.2.2",
+    "sqlalchemy[asyncio,asyncpg]>=2.0.48",
+    "uvicorn>=0.42.0",
+]
+
+[project.scripts]
+statistic = "statistic:main"
+
+[build-system]
+requires = ["uv_build>=0.11.1,<0.12.0"]
+build-backend = "uv_build"
